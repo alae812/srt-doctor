@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "srt-doctor"
-version = "0.1.0"
+version = "0.2.0"
 description = "Check and repair SRT subtitle files: overlaps, timings, line length and reading speed"
 readme = "README.md"
 requires-python = ">=3.9"

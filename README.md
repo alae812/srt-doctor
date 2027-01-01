@@ -9,6 +9,8 @@ Comprueba y repara archivos de subtítulos **SRT**: solapes, tiempos imposibles,
 ```bash
 PYTHONPATH=src python3 -m srtdoctor examples/ejemplo.srt
 PYTHONPATH=src python3 -m srtdoctor examples/ejemplo.srt --fix > reparado.srt
+PYTHONPATH=src python3 -m srtdoctor examples/ejemplo.srt --json   # informe JSON para scripts/CI
+# límites ajustables: --max-chars 42 --max-cps 21
 ```
 
 ## Tests
